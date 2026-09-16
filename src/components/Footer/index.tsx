@@ -6,7 +6,7 @@ import Link from "next/link";
 
 const Footer = () => {
   const contacts = [
-    { text: "+7(812)900-50-51", link: "tel:+7(812)900-50-51" },
+    { text: "+7(952)260-89-47", link: "tel:+7(952)260-89-47" },
     { text: "info@vibro-laser.com", link: "mailto:info@vibro-laser.com" },
   ];
 
